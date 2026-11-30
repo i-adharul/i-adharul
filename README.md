@@ -1,8 +1,8 @@
 # Muhammad Adharul Imron
 
-**Full Stack Developer** · Jakarta, Indonesia
+**Jakarta, Indonesia**
 
-Full Stack Developer (JavaScript/TypeScript, Node.js, React, Next.js, PostgreSQL) with 3+ years in data and product at Mekari, Moladin, Paper.id, and Ruangguru. Hacktiv8 Honor Award graduate (98/100) who scored 94–100 on all 11 live-coding exams without AI. Builds tested, deployed apps anyone can try in one click: a race-safe inventory system, a realtime market dashboard, and an AI stock assistant. Seeking a full stack or backend developer role.
+Full Stack Developer (JavaScript/TypeScript, Node.js, React, Next.js, PostgreSQL) with 3+ years in data and product at Mekari, Moladin, Paper.id, and Ruangguru, including cutting a 12-hour daily workload to 2 hours with Python on Google Cloud at Moladin. Hacktiv8 Honor Award graduate (98/100) who scored 94–100 on all 11 live-coding exams without AI. Builds tested, deployed apps anyone can try in one click: a race-safe inventory system, a realtime market dashboard, and an AI stock assistant. Seeking a full stack or backend developer role.
 
 **Portfolio:** [adharul.my.id](https://www.adharul.my.id), with projects and CV in one place.
 
@@ -46,11 +46,6 @@ Tablet game and role-based admin CMS for a Wacoal Bloom in-store launch activati
 Next.js, TypeScript, MongoDB, Zod, Gemini API, Vercel. Private client repository.
 
 <img src="images/wacoal-bloom-bash.png" alt="Bloom Bash tablet game screen" width="280">
-
-### Earlier projects (Hacktiv8)
-
-- [github.com/Group-Project-Idn/pejuang-umr](https://github.com/Group-Project-Idn/pejuang-umr): multiplayer board game about surviving 12 months on a Jakarta minimum wage (team of 2; TypeScript, Next.js, Socket.IO).
-- [github.com/Group-Project-Idn/anna-101](https://github.com/Group-Project-Idn/anna-101): English practice where two learners chat in real time with a Gemini tutor (team of 2; React, Express, Socket.IO).
 
 ## Skills
 
