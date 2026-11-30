@@ -2,7 +2,7 @@
 
 **Jakarta, Indonesia**
 
-Full Stack Developer (JavaScript/TypeScript, Node.js, React, Next.js, PostgreSQL) with 3+ years in data and product at Mekari, Moladin, Paper.id, and Ruangguru, including cutting a 12-hour daily workload to 2 hours with Python on Google Cloud at Moladin. Hacktiv8 Honor Award graduate (98/100) who scored 94–100 on all 11 live-coding exams without AI. Builds tested, deployed apps anyone can try in one click: a race-safe inventory system, a realtime market dashboard, and an AI stock assistant. Seeking a full stack or backend developer role.
+Full Stack Developer (JavaScript/TypeScript, Node.js, React, Next.js, PostgreSQL) with 3+ years in data and product at Mekari, Moladin, Paper.id, and Ruangguru, including cutting a 12-hour daily workload to 2 hours with Python at Moladin. Hacktiv8 Honor Award graduate (98/100; live-coding 94–100 without AI). Delivered a tablet game and admin CMS for a retail brand as a freelancer, and built three live, tested apps: a race-safe inventory system, a realtime market dashboard, and an AI stock assistant. Seeking a full stack or backend developer role.
 
 **Portfolio:** [adharul.my.id](https://www.adharul.my.id), with projects and CV in one place.
 
