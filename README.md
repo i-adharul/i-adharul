@@ -2,7 +2,7 @@
 
 **Jakarta, Indonesia**
 
-Full Stack Developer (JavaScript/TypeScript, Node.js, React, Next.js, PostgreSQL) with 3+ years in data and product at Mekari, Moladin, Paper.id, and Ruangguru, including cutting a 12-hour daily workload to 2 hours with Python at Moladin. Hacktiv8 Honor Award graduate (98/100; live-coding 94–100 without AI). Delivered a tablet game and admin CMS for a retail brand as a freelancer, and built three live, tested apps: a race-safe inventory system, a realtime market dashboard, and an AI stock assistant. Seeking a full stack or backend developer role.
+Full Stack Developer (JavaScript/TypeScript, Node.js, React, Next.js, PostgreSQL) with 3+ years in data and product at Mekari, Moladin, Paper.id, and Ruangguru, including cutting a 12-hour daily workload to 2 hours with Python at Moladin. Hacktiv8 Honor Award graduate (98/100; live-coding 94–100 without AI). Built three live, tested apps (a race-safe inventory system, a realtime market dashboard, and an AI stock assistant), and currently building a tablet game and admin CMS for a retail brand as a freelancer. Seeking a full stack or backend developer role.
 
 **Portfolio:** [adharul.my.id](https://www.adharul.my.id), with projects and CV in one place.
 
@@ -42,7 +42,7 @@ Live: [tanyastok.adharul.my.id](https://tanyastok.adharul.my.id) · Code: [githu
 
 ### Bloom Bash: in-store tablet game and CMS (Freelance, Oct 2026 – Present)
 
-Tablet game and role-based admin CMS for a Wacoal Bloom in-store launch activation: PRD, data model, and API spec from the client brief, client meetings from kickoff to sign-off, and an offline-first flow so the game kept running when store internet dropped.
+Building a tablet game and role-based admin CMS for a Wacoal Bloom in-store launch activation: PRD, data model, and API spec from the client brief, client meetings from kickoff through weekly demos, and an offline-first flow so the game keeps running when store internet drops.
 Next.js, TypeScript, MongoDB, Zod, Gemini API, Vercel. Private client repository.
 
 <img src="images/wacoal-bloom-bash.png" alt="Bloom Bash tablet game screen" width="280">
